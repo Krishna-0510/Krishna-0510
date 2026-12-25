@@ -1,246 +1,86 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Krishna%20Prajapati&SfontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20MCA%2727%20@%20VIT%20Bhopal&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=14206b&height=170&text=Krishna%20Prajapati&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=AI%20%26%20ML%20Developer%20%7C%20MCA%20student%2C%20VIT%20Bhopal&descAlignY=70&descSize=18" width="100%" alt="Krishna Prajapati, AI and ML Developer"/>
 
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishna-prajapati-781481343/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Krishna-0510)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=flat-square&logo=firefox&logoColor=white)](https://krishna-portfolio-zeta-neon.vercel.app)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kp602552@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ff5a1f?style=for-the-badge&logo=vercel&logoColor=white)](https://krishna-portfolio-zeta-neon.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-14206b?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishna-prajapati-781481343/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-14206b?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/5umI5BzB0l/)
+[![Email](https://img.shields.io/badge/Email-14206b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kp602552@gmail.com)
 
 </div>
 
-<br>
+## About me
 
-### 👋 About Me
+MCA student and AI/ML enthusiast building LLM-powered applications, RAG pipelines and machine learning solutions, along with full-stack web apps.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2C9EF7&center=false&vCenter=true&width=500&lines=Full-Stack+Developer;MCA+%2727+%40+VIT+Bhopal;Building+MERN+%2B+React+Native+Apps;Exploring+Agentic+AI+%2B+RAG+Pipelines;Placement-Ready+%7C+Open+to+Internships" alt="Typing SVG" />
+## Skills
 
-```java
-public class Krishna {
-    String name     = "Krishna Prajapati";
-    String degree   = "MCA '27 @ VIT Bhopal  |  BCA CGPA: 9.26";
-    String[] stack  = {"Java", "Python", "Node.js", "React", "ASP.NET", "PHP", "Next.js"};
-    String focus    = "Shipping real production apps — from architecture to deployment";
-    String goal     = "Placement-ready | Open to internships";
-}
-```
+| Area | Tools |
+|---|---|
+| **AI and LLM** | RAG pipelines, embeddings and pgvector, Ollama, machine learning, feature engineering, scikit-learn |
+| **Backend** | FastAPI, Spring Boot, Flask, Node.js and Express, .NET, PHP, REST APIs and JWT |
+| **Web and mobile** | React.js, Next.js, React Native, Android with Kotlin, JavaScript, TypeScript, HTML, CSS, Bootstrap, Streamlit |
+| **Languages and data** | Python, Java, C++, MySQL, PostgreSQL, MongoDB |
 
----
+## Currently building: AutoDistill
 
-### 🛠️ Tech Stack
+My MCA capstone: a self-improving platform that cuts LLM costs by finding which queries a small model can safely handle, training it, rolling it out gradually and watching for drift.
+
+`Qwen2.5` `QLoRA` `PyTorch` `FastAPI` `Ollama` `scikit-learn`
+
+**Progress so far:** the safety gate rejected both tested adapters because the AI judge failed calibration against human labels. Rollback and drift handling are demonstrated in simulation, with a 61.9% cost saving on synthetic traffic at assumed prices.
+
+## Featured projects
+
+### [YatraVerse AI](https://github.com/Krishna-0510/yatraverse): AI-powered travel app for Indian heritage
+- Kotlin Android app with login, destination browsing and an "Ask Yatra" chat covering 9 monuments, backed by Spring Boot, JWT and PostgreSQL.
+- RAG pipeline with 55 chunks, BGE-M3 embeddings and pgvector search.
+- A self-hosted Qwen3 4B model answers from retrieved context and says "I don't know" to off-topic questions.
+
+### MindWatch: AI-based web application
+- ML classification model served through FastAPI and used by a React frontend.
+- Basic RAG pipeline that fetches context before generating LLM responses.
+- End-to-end data preparation and model integration.
+
+### [Krishna Kirana Stores](https://github.com/Krishna-0510/kirana): full-stack retail platform
+- React web app for a local grocery store, with a React Native admin app.
+- Node.js and Express REST API with JWT authentication.
+- MongoDB data models for products, orders and users.
+
+## More projects
+
+| Project | What it is | Built with |
+|---|---|---|
+| [Event Management System](https://github.com/Krishna-0510/events) | Event booking with admin dashboard and reports | ASP.NET, C#, SQL Server |
+| Cartivate | Car rental fleet and reservation system | ASP.NET, VB, MySQL |
+| [Multiuser Chatbot](https://github.com/Krishna-0510/chat) | Multi-client TCP chat server | Java, Sockets, JDBC, MySQL |
+| [GruhSeva](https://github.com/Krishna-0510/gruhseva) | Home services booking platform | PHP, MySQL |
+| College Discovery | College search platform | Next.js, TypeScript, Prisma |
+| [Portfolio](https://github.com/Krishna-0510/portfolio) | My developer portfolio | HTML, CSS, JavaScript |
+
+## Education
+
+- **Master of Computer Application**, Vellore Institute of Technology, 2025–2027, CGPA 8.02
+- **Bachelor of Computer Application**, SEMCOM, Charotar Vidyamandal University, 2022–2025, CGPA 9.26
+
+Selected for **TCS Digital** through TCS NQT, awaiting joining letter. Open to conversations about AI/ML and full-stack work.
+
+## LeetCode
+
+183 problems solved in C++ and 55 in MySQL.
 
 <div align="center">
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+[![LeetCode stats](https://leetcard.jacoblin.cool/5umI5BzB0l?theme=light&ext=heatmap)](https://leetcode.com/u/5umI5BzB0l/)
 
 </div>
 
----
-
-### 🚀 Featured Projects
+## GitHub activity
 
 <div align="center">
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<img src="https://github-readme-streak-stats-eight.vercel.app?user=Krishna-0510&theme=default&hide_border=true" width="60%" alt="GitHub streak"/>
 
-#### 🏪 E-Commerce Store WebApp
-
-[![View Repo](https://img.shields.io/badge/View-Repository-2c5364?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Krishna-0510/personal-project)
-![Stars](https://img.shields.io/github/stars/Krishna-0510/personal-project?style=flat-square&color=yellow&label=%E2%98%85)
-![Language](https://img.shields.io/github/languages/top/Krishna-0510/personal-project?style=flat-square&color=informational)
-
-Full production grocery app — React customer web app, React Native admin mobile app, Node.js/Express REST API, and MongoDB Atlas with 57 products. Ships Firebase Google auth, custom OTP + JWT + bcrypt admin auth, TOTP 2FA, and Cloudinary image management.
-
-`React` `Vite` `Tailwind` `Node.js` `Express` `MongoDB` `Firebase` `JWT` `React Native` `Expo`
-
-</td>
-<td width="50%" valign="top">
-
-#### 🧠 MindWatch — AI Mental Health System
-
-[![View Repo](https://img.shields.io/badge/View-Repository-2c5364?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Krishna-0510/MindWatch-Prediction)
-![Stars](https://img.shields.io/github/stars/Krishna-0510/MindWatch-Prediction?style=flat-square&color=yellow&label=%E2%98%85)
-![Language](https://img.shields.io/github/languages/top/Krishna-0510/MindWatch-Prediction?style=flat-square&color=informational)
-
-Agentic AI chatbot with a full RAG pipeline — LangChain + LangGraph + OpenAI API + FAISS vector DB. Pairs a TensorFlow neural net for passive psychological analysis with a FastAPI backend that responds in under 200ms.
-
-`Python` `FastAPI` `LangChain` `LangGraph` `OpenAI` `RAG` `FAISS` `TensorFlow` `Firebase`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 📅 Event Management System
-
-[![View Repo](https://img.shields.io/badge/View-Repository-2c5364?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Krishna-0510/EventManagement-ASP-SQLServer)
-![Stars](https://img.shields.io/github/stars/Krishna-0510/EventManagement-ASP-SQLServer?style=flat-square&color=yellow&label=%E2%98%85)
-![Language](https://img.shields.io/github/languages/top/Krishna-0510/EventManagement-ASP-SQLServer?style=flat-square&color=informational)
-
-Full-stack event platform with an admin dashboard, complete booking lifecycle, and financial reporting. SMTP email automation cuts manual follow-ups by 80%.
-
-`ASP.NET` `C#` `SQL Server` `JavaScript` `Chart.js` `SMTP`
-
-</td>
-<td width="50%" valign="top">
-
-#### 🚗 Cartivate — Car Rental
-
-[![View Repo](https://img.shields.io/badge/View-Repository-2c5364?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Krishna-0510/Cartivate-CarRental-ASP-VB)
-![Stars](https://img.shields.io/github/stars/Krishna-0510/Cartivate-CarRental-ASP-VB?style=flat-square&color=yellow&label=%E2%98%85)
-![Language](https://img.shields.io/github/languages/top/Krishna-0510/Cartivate-CarRental-ASP-VB?style=flat-square&color=informational)
-
-Fleet and reservation management system with Crystal Reports, an AJAX-driven UI, and a live analytics dashboard.
-
-`ASP.NET` `VB` `MySQL` `AJAX` `Crystal Reports`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 💬 Multiuser Chatbot
-
-[![View Repo](https://img.shields.io/badge/View-Repository-2c5364?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Krishna-0510/Multiuser-ObjectChatbot-Java)
-![Stars](https://img.shields.io/github/stars/Krishna-0510/Multiuser-ObjectChatbot-Java?style=flat-square&color=yellow&label=%E2%98%85)
-![Language](https://img.shields.io/github/languages/top/Krishna-0510/Multiuser-ObjectChatbot-Java?style=flat-square&color=informational)
-
-Multi-client TCP socket server built on Java multithreading, handling 20+ simultaneous users at under 50ms latency. Uses JDBC + MySQL for persistent message storage.
-
-`Java JDK 21` `Sockets` `Multithreading` `JDBC` `MySQL` `Swing`
-
-</td>
-<td width="50%" valign="top">
-
-#### 🏠 GruhSeva — Home Services
-
-[![View Repo](https://img.shields.io/badge/View-Repository-2c5364?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Krishna-0510/GruhSeva-HomeServices-PHP)
-![Stars](https://img.shields.io/github/stars/Krishna-0510/GruhSeva-HomeServices-PHP?style=flat-square&color=yellow&label=%E2%98%85)
-![Language](https://img.shields.io/github/languages/top/Krishna-0510/GruhSeva-HomeServices-PHP?style=flat-square&color=informational)
-
-Home service booking platform with separate customer and admin dashboards, real-time booking, and automatic provider allocation.
-
-`PHP` `MySQL`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 🎓 College Discovery
-
-[![View Repo](https://img.shields.io/badge/View-Repository-2c5364?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Krishna-0510/college-discovery1)
-![Stars](https://img.shields.io/github/stars/Krishna-0510/college-discovery1?style=flat-square&color=yellow&label=%E2%98%85)
-![Language](https://img.shields.io/github/languages/top/Krishna-0510/college-discovery1?style=flat-square&color=informational)
-
-College search and discovery platform built on a modern full-stack architecture with Prisma ORM.
-
-`Next.js` `TypeScript` `Prisma` `Tailwind`
-
-</td>
-<td width="50%" valign="top">
-
-#### 🌐 Personal Portfolio
-
-[![View Repo](https://img.shields.io/badge/View-Repository-2c5364?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Krishna-0510/krishna-portfolio)
-![Stars](https://img.shields.io/github/stars/Krishna-0510/krishna-portfolio?style=flat-square&color=yellow&label=%E2%98%85)
-![Language](https://img.shields.io/github/languages/top/Krishna-0510/krishna-portfolio?style=flat-square&color=informational)
-
-Responsive developer portfolio deployed on Vercel, featuring a project showcase, resume download, and contact links.
-
-`HTML` `CSS` `JS` `Vercel`
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats-eight.vercel.app?user=Krishna-0510&theme=tokyonight&hide_border=true" width="60%"/>
-
-</div>
-
----
-
-### 💡 LeetCode Stats
-
-<div align="center">
-
-<!-- <a href="https://leetcode.com/u/5umI5BzB0l/">
-  <img src="https://leetcode-stats-card-eight.vercel.app/api?username=your_actual_username&theme=dark&border=false" alt="LeetCode Stats"/>
-</a> -->
-
-<br/>
-
-[![LeetCode Stats](https://leetcard.jacoblin.cool/5umI5BzB0l?theme=dark&font=baloo2&ext=heatmap)](https://leetcode.com/u/5umI5BzB0l/)
-
-</div>
-
----
-
-### 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Krishna-0510/Krishna-0510/output/github-contribution-grid-snake.svg" width="90%" alt="snake animation"/>
-
-</div>
-
-
-
----
-
-### 🎯 What I'm Currently Doing
-
-- 🎓 Pursuing **MCA at VIT Bhopal** (Batch of 2027) — BCA CGPA: 9.35
-- ✅ Cleared **TCS NQT** — **PLACED (TCS Digital) - Waiting for JL**
-- 🏪 Building **Krishna Kirana Stores** — a real production MERN + React Native grocery app
-- 🤖 Working on **MindWatch** — Agentic AI with RAG, LangChain, and TensorFlow
-- 📚 Strengthening **DSA in C++** and **system design** for placements
-- 🔍 Actively looking for **internships and placement opportunities**
-
----
-
-### 🤝 Let's Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishna-prajapati-781481343/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=firefox&logoColor=white)](https://krishna-portfolio-zeta-neon.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Krishna-0510)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kp602552@gmail.com)
-
-<img src="https://komarev.com/ghpvc/?username=Krishna-0510&label=Profile%20Views&color=2c5364&style=flat" alt="profile views"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
+<img src="https://raw.githubusercontent.com/Krishna-0510/Krishna-0510/output/github-contribution-grid-snake.svg" width="90%" alt="Contribution snake"/>
 
 </div>
