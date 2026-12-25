@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=14206b&height=170&text=Krishna%20Prajapati&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=AI%20%26%20ML%20Developer%20%7C%20MCA%20student%2C%20VIT%20Bhopal&descAlignY=70&descSize=18" width="100%" alt="Krishna Prajapati, AI and ML Developer"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=14206b&height=170&text=Krishna%20Prajapati&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=AI%20and%20ML%20Developer%20%7C%20MCA%20student%2C%20VIT%20Bhopal&descAlignY=70&descSize=18" width="100%" alt="Krishna Prajapati, AI and ML Developer"/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ff5a1f?style=for-the-badge&logo=vercel&logoColor=white)](https://krishna-portfolio-zeta-neon.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-14206b?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishna-prajapati-781481343/)
