@@ -28,19 +28,39 @@ MCA student and AI/ML enthusiast building LLM-powered applications, RAG pipeline
 
 ## My repositories
 
-Select a card to open its repository.
-
 <div align="center">
-
-<a href="https://github.com/Krishna-0510/yatraverse"><img src="./card-yatraverse.svg" width="49%" alt="YatraVerse AI: RAG travel assistant for Indian heritage, with an Android app, Spring Boot and FastAPI. Built with Kotlin, Spring Boot, pgvector."/></a>
-<a href="https://github.com/Krishna-0510/mindwatch"><img src="./card-mindwatch.svg" width="49%" alt="MindWatch: Turns daily mood and sleep check-ins into AI-generated insights. Built with Python, FastAPI, PostgreSQL."/></a>
-<a href="https://github.com/Krishna-0510/kirana"><img src="./card-kirana.svg" width="49%" alt="Krishna Kirana Stores: Online store for a local grocery shop, handling live customer orders. Built with React, Node.js, MongoDB."/></a>
-<a href="https://github.com/Krishna-0510/contextly"><img src="./card-contextly.svg" width="49%" alt="Contextly: Resumes interrupted AI coding sessions with context intact. In development. Built with JavaScript, Chrome extension."/></a>
-<a href="https://github.com/Krishna-0510/events"><img src="./card-events.svg" width="49%" alt="Event Management: Schedules events and reports on them with charts. Built with ASP.NET, SQL Server, Chart.js."/></a>
-<a href="https://github.com/Krishna-0510/smartfleet"><img src="./card-smartfleet.svg" width="49%" alt="SmartFleet Analytics: Fleet dashboard tracking KPIs across 5,000+ delivery records. Built with R, R Shiny."/></a>
-
-<a href="https://smartfleet-analytics.shinyapps.io/smartfleetanalytics/">SmartFleet live demo</a>
-
+<table>
+<tr>
+<td width="50%" align="center">
+<a href="https://github.com/Krishna-0510/yatraverse"><img src="./card-yatraverse.svg" width="100%" alt="YatraVerse AI: RAG travel assistant for Indian heritage, with an Android app, Spring Boot and FastAPI. Built with Kotlin, Spring Boot, pgvector."/></a><br>
+<a href="https://github.com/Krishna-0510/yatraverse">View repository</a>
+</td>
+<td width="50%" align="center">
+<a href="https://github.com/Krishna-0510/mindwatch"><img src="./card-mindwatch.svg" width="100%" alt="MindWatch: Turns daily mood and sleep check-ins into AI-generated insights. Built with Python, FastAPI, PostgreSQL."/></a><br>
+<a href="https://github.com/Krishna-0510/mindwatch">View repository</a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<a href="https://github.com/Krishna-0510/kirana"><img src="./card-kirana.svg" width="100%" alt="Krishna Kirana Stores: Online store for a local grocery shop, handling live customer orders. Built with React, Node.js, MongoDB."/></a><br>
+<a href="https://github.com/Krishna-0510/kirana">View repository</a>
+</td>
+<td width="50%" align="center">
+<a href="https://github.com/Krishna-0510/contextly"><img src="./card-contextly.svg" width="100%" alt="Contextly: Resumes interrupted AI coding sessions with context intact. In development. Built with JavaScript, Chrome extension."/></a><br>
+<a href="https://github.com/Krishna-0510/contextly">View repository</a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<a href="https://github.com/Krishna-0510/events"><img src="./card-events.svg" width="100%" alt="Event Management: Schedules events and reports on them with charts. Built with ASP.NET, SQL Server, Chart.js."/></a><br>
+<a href="https://github.com/Krishna-0510/events">View repository</a>
+</td>
+<td width="50%" align="center">
+<a href="https://github.com/Krishna-0510/smartfleet"><img src="./card-smartfleet.svg" width="100%" alt="SmartFleet Analytics: Fleet dashboard tracking KPIs across 5,000+ delivery records. Built with R, R Shiny."/></a><br>
+<a href="https://github.com/Krishna-0510/smartfleet">View repository</a> &nbsp; <a href="https://smartfleet-analytics.shinyapps.io/smartfleetanalytics/">Live demo</a>
+</td>
+</tr>
+</table>
 </div>
 
 ## Education
@@ -50,11 +70,7 @@ Select a card to open its repository.
 
 ## LeetCode
 
-183 problems solved in C++ and 55 in MySQL. The bigger the star, the more problems solved in that topic.
-
-<img src="./leetcode.svg" width="100%" alt="LeetCode problems solved by topic"/>
-
-**Achievements:** 50 Days Badge 2026, 100 Days Badge 2026 and Top SQL 50.
+<a href="https://leetcode.com/u/5umI5BzB0l/"><img src="./leetcode.svg" width="100%" alt="LeetCode: 50 Days 2026, 100 Days 2026 and Top SQL 50 badges"/></a>
 
 ## GitHub activity
 
