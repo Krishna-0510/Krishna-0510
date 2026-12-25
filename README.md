@@ -90,43 +90,6 @@ MCA student and AI/ML enthusiast building LLM-powered applications, RAG pipeline
 <p align="center"><code>R</code> <code>R Shiny</code></p>
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-<h3 align="center"><a href="https://github.com/Krishna-0510/chat">Multiuser Chatbot</a></h3>
-<p align="center">
-<a href="https://github.com/Krishna-0510/chat"><img src="https://img.shields.io/badge/View%20repository-14206b?style=for-the-badge&logo=github&logoColor=white" alt="Multiuser Chatbot repository"/></a>
-</p>
-<p>Multiuser chat application using sockets and JDBC.</p>
-<p align="center"><code>Java</code> <code>Sockets</code> <code>JDBC</code></p>
-</td>
-<td width="50%" valign="top">
-<h3 align="center"><a href="https://github.com/Krishna-0510/gruhseva">GruhSeva</a></h3>
-<p align="center">
-<a href="https://github.com/Krishna-0510/gruhseva"><img src="https://img.shields.io/badge/View%20repository-14206b?style=for-the-badge&logo=github&logoColor=white" alt="GruhSeva repository"/></a>
-</p>
-<p>Home service booking system.</p>
-<p align="center"><code>PHP</code> <code>MySQL</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3 align="center"><a href="https://github.com/Krishna-0510/dsa">DSA in C++</a></h3>
-<p align="center">
-<a href="https://github.com/Krishna-0510/dsa"><img src="https://img.shields.io/badge/View%20repository-14206b?style=for-the-badge&logo=github&logoColor=white" alt="DSA in C++ repository"/></a>
-</p>
-<p>Data structures and algorithms solutions, organised by topic.</p>
-<p align="center"><code>C++</code> <code>LeetCode</code></p>
-</td>
-<td width="50%" valign="top">
-<h3 align="center"><a href="https://github.com/Krishna-0510/portfolio">Personal Portfolio</a></h3>
-<p align="center">
-<a href="https://github.com/Krishna-0510/portfolio"><img src="https://img.shields.io/badge/View%20repository-14206b?style=for-the-badge&logo=github&logoColor=white" alt="Personal Portfolio repository"/></a>
-<a href="https://krishna-portfolio-zeta-neon.vercel.app"><img src="https://img.shields.io/badge/Live%20demo-ff5a1f?style=for-the-badge" alt="Personal Portfolio live demo"/></a>
-</p>
-<p>My portfolio website with projects, skills and resume.</p>
-<p align="center"><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
-</td>
-</tr>
 </table>
 </div>
 
