@@ -9,7 +9,7 @@
 [![Email](https://img.shields.io/badge/Email-5c4a3d?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kp602552@gmail.com)
 
 
-Selected for **TCS Digital** through TCS NQT, awaiting joining letter. Open to conversations about AI/ML and full-stack work.
+Selected for **TCS Digital**, awaiting joining letter. Open to conversations about AI/ML and full-stack work.
 
 </div>
 
