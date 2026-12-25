@@ -37,33 +37,104 @@ My MCA capstone: a self-improving platform that cuts LLM costs by finding which 
 
 **Progress so far:** the safety gate rejected both tested adapters because the AI judge failed calibration against human labels. Rollback and drift handling are demonstrated in simulation, with a 61.9% cost saving on synthetic traffic at assumed prices.
 
-## Featured projects
+## My repositories
 
-### [YatraVerse AI](https://github.com/Krishna-0510/yatraverse): AI-powered travel app for Indian heritage
-- Kotlin Android app with login, destination browsing and an "Ask Yatra" chat covering 9 monuments, backed by Spring Boot, JWT and PostgreSQL.
-- RAG pipeline with 55 chunks, BGE-M3 embeddings and pgvector search.
-- A self-hosted Qwen3 4B model answers from retrieved context and says "I don't know" to off-topic questions.
-
-### MindWatch: AI-based web application
-- ML classification model served through FastAPI and used by a React frontend.
-- Basic RAG pipeline that fetches context before generating LLM responses.
-- End-to-end data preparation and model integration.
-
-### [Krishna Kirana Stores](https://github.com/Krishna-0510/kirana): full-stack retail platform
-- React web app for a local grocery store, with a React Native admin app.
-- Node.js and Express REST API with JWT authentication.
-- MongoDB data models for products, orders and users.
-
-## More projects
-
-| Project | What it is | Built with |
-|---|---|---|
-| [Event Management System](https://github.com/Krishna-0510/events) | Event booking with admin dashboard and reports | ASP.NET, C#, SQL Server |
-| Cartivate | Car rental fleet and reservation system | ASP.NET, VB, MySQL |
-| [Multiuser Chatbot](https://github.com/Krishna-0510/chat) | Multi-client TCP chat server | Java, Sockets, JDBC, MySQL |
-| [GruhSeva](https://github.com/Krishna-0510/gruhseva) | Home services booking platform | PHP, MySQL |
-| College Discovery | College search platform | Next.js, TypeScript, Prisma |
-| [Portfolio](https://github.com/Krishna-0510/portfolio) | My developer portfolio | HTML, CSS, JavaScript |
+<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/Krishna-0510/yatraverse">YatraVerse AI</a></h3>
+<p align="center">
+<a href="https://github.com/Krishna-0510/yatraverse"><img src="https://img.shields.io/badge/View%20repository-14206b?style=for-the-badge&logo=github&logoColor=white" alt="YatraVerse AI repository"/></a>
+</p>
+<p>RAG tourism assistant for Indian heritage: Android app, Spring Boot backend and a FastAPI service that answers with a self-hosted Qwen3 4B model.</p>
+<p align="center"><code>Kotlin</code> <code>Spring Boot</code> <code>FastAPI</code> <code>pgvector</code></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/Krishna-0510/mindwatch">MindWatch</a></h3>
+<p align="center">
+<a href="https://github.com/Krishna-0510/mindwatch"><img src="https://img.shields.io/badge/View%20repository-14206b?style=for-the-badge&logo=github&logoColor=white" alt="MindWatch repository"/></a>
+</p>
+<p>Wellness dashboard that turns daily mood and sleep check-ins into AI-generated insights.</p>
+<p align="center"><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/Krishna-0510/kirana">Krishna Kirana Stores</a></h3>
+<p align="center">
+<a href="https://github.com/Krishna-0510/kirana"><img src="https://img.shields.io/badge/View%20repository-14206b?style=for-the-badge&logo=github&logoColor=white" alt="Krishna Kirana Stores repository"/></a>
+</p>
+<p>E-commerce platform for a local kirana store that handles live customer orders, with a React Native admin app.</p>
+<p align="center"><code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/Krishna-0510/contextly">Contextly</a></h3>
+<p align="center">
+<a href="https://github.com/Krishna-0510/contextly"><img src="https://img.shields.io/badge/View%20repository-14206b?style=for-the-badge&logo=github&logoColor=white" alt="Contextly repository"/></a>
+</p>
+<p>AI session manager that resumes interrupted coding sessions with their context intact. In development.</p>
+<p align="center"><code>JavaScript</code> <code>Chrome extension</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/Krishna-0510/events">Event Management System</a></h3>
+<p align="center">
+<a href="https://github.com/Krishna-0510/events"><img src="https://img.shields.io/badge/View%20repository-14206b?style=for-the-badge&logo=github&logoColor=white" alt="Event Management System repository"/></a>
+</p>
+<p>Event management with scheduling and Chart.js reports.</p>
+<p align="center"><code>ASP.NET</code> <code>SQL Server</code> <code>Chart.js</code></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/Krishna-0510/smartfleet">SmartFleet Analytics</a></h3>
+<p align="center">
+<a href="https://github.com/Krishna-0510/smartfleet"><img src="https://img.shields.io/badge/View%20repository-14206b?style=for-the-badge&logo=github&logoColor=white" alt="SmartFleet Analytics repository"/></a>
+<a href="https://smartfleet-analytics.shinyapps.io/smartfleetanalytics/"><img src="https://img.shields.io/badge/Live%20demo-ff5a1f?style=for-the-badge" alt="SmartFleet Analytics live demo"/></a>
+</p>
+<p>Fleet dashboard tracking KPIs across 5,000+ delivery records.</p>
+<p align="center"><code>R</code> <code>R Shiny</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/Krishna-0510/chat">Multiuser Chatbot</a></h3>
+<p align="center">
+<a href="https://github.com/Krishna-0510/chat"><img src="https://img.shields.io/badge/View%20repository-14206b?style=for-the-badge&logo=github&logoColor=white" alt="Multiuser Chatbot repository"/></a>
+</p>
+<p>Multiuser chat application using sockets and JDBC.</p>
+<p align="center"><code>Java</code> <code>Sockets</code> <code>JDBC</code></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/Krishna-0510/gruhseva">GruhSeva</a></h3>
+<p align="center">
+<a href="https://github.com/Krishna-0510/gruhseva"><img src="https://img.shields.io/badge/View%20repository-14206b?style=for-the-badge&logo=github&logoColor=white" alt="GruhSeva repository"/></a>
+</p>
+<p>Home service booking system.</p>
+<p align="center"><code>PHP</code> <code>MySQL</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/Krishna-0510/dsa">DSA in C++</a></h3>
+<p align="center">
+<a href="https://github.com/Krishna-0510/dsa"><img src="https://img.shields.io/badge/View%20repository-14206b?style=for-the-badge&logo=github&logoColor=white" alt="DSA in C++ repository"/></a>
+</p>
+<p>Data structures and algorithms solutions, organised by topic.</p>
+<p align="center"><code>C++</code> <code>LeetCode</code></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center"><a href="https://github.com/Krishna-0510/portfolio">Personal Portfolio</a></h3>
+<p align="center">
+<a href="https://github.com/Krishna-0510/portfolio"><img src="https://img.shields.io/badge/View%20repository-14206b?style=for-the-badge&logo=github&logoColor=white" alt="Personal Portfolio repository"/></a>
+<a href="https://krishna-portfolio-zeta-neon.vercel.app"><img src="https://img.shields.io/badge/Live%20demo-ff5a1f?style=for-the-badge" alt="Personal Portfolio live demo"/></a>
+</p>
+<p>My portfolio website with projects, skills and resume.</p>
+<p align="center"><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
+</td>
+</tr>
+</table>
+</div>
 
 ## Education
 
