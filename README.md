@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=14206b&height=170&text=Krishna%20Prajapati&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=AI%20and%20ML%20Developer%20%7C%20MCA%20student%2C%20VIT%20Bhopal&descAlignY=70&descSize=18" width="100%" alt="Krishna Prajapati, AI and ML Developer"/>
+<img src="./header.svg" width="100%" alt="Krishna Prajapati, AI and ML Developer"/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ff5a1f?style=for-the-badge&logo=vercel&logoColor=white)](https://krishna-portfolio-zeta-neon.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-14206b?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishna-prajapati-781481343/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-14206b?style=for-the-badge)](https://www.linkedin.com/in/krishna-prajapati-781481343/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-14206b?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/5umI5BzB0l/)
 [![Email](https://img.shields.io/badge/Email-14206b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kp602552@gmail.com)
 
@@ -15,16 +15,23 @@ MCA student and AI/ML enthusiast building LLM-powered applications, RAG pipeline
 
 ## Skills
 
-| Area | Tools |
-|---|---|
-| **AI and LLM** | RAG pipelines, embeddings and pgvector, Ollama, machine learning, feature engineering, scikit-learn |
-| **Backend** | FastAPI, Spring Boot, Flask, Node.js and Express, .NET, PHP, REST APIs and JWT |
-| **Web and mobile** | React.js, Next.js, React Native, Android with Kotlin, JavaScript, TypeScript, HTML, CSS, Bootstrap, Streamlit |
-| **Languages and data** | Python, Java, C++, MySQL, PostgreSQL, MongoDB |
+**AI and LLM**<br>
+![RAG pipelines](https://img.shields.io/badge/RAG%20pipelines-ff5a1f?style=flat-square) ![Embeddings](https://img.shields.io/badge/Embeddings-ff5a1f?style=flat-square) ![pgvector](https://img.shields.io/badge/pgvector-ff5a1f?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-ff5a1f?style=flat-square) ![Machine learning](https://img.shields.io/badge/Machine%20learning-ff5a1f?style=flat-square) ![Feature engineering](https://img.shields.io/badge/Feature%20engineering-ff5a1f?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-ff5a1f?style=flat-square)
+
+**Backend**<br>
+![FastAPI](https://img.shields.io/badge/FastAPI-14206b?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-14206b?style=flat-square) ![Flask](https://img.shields.io/badge/Flask-14206b?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-14206b?style=flat-square) ![Express](https://img.shields.io/badge/Express-14206b?style=flat-square) ![.NET](https://img.shields.io/badge/.NET-14206b?style=flat-square) ![PHP](https://img.shields.io/badge/PHP-14206b?style=flat-square) ![REST APIs](https://img.shields.io/badge/REST%20APIs-14206b?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-14206b?style=flat-square)
+
+**Web and mobile**<br>
+![React.js](https://img.shields.io/badge/React.js-c2410c?style=flat-square) ![Next.js](https://img.shields.io/badge/Next.js-c2410c?style=flat-square) ![React Native](https://img.shields.io/badge/React%20Native-c2410c?style=flat-square) ![Kotlin Android](https://img.shields.io/badge/Kotlin%20Android-c2410c?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-c2410c?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-c2410c?style=flat-square) ![HTML](https://img.shields.io/badge/HTML-c2410c?style=flat-square) ![CSS](https://img.shields.io/badge/CSS-c2410c?style=flat-square) ![Bootstrap](https://img.shields.io/badge/Bootstrap-c2410c?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-c2410c?style=flat-square)
+
+**Languages and data**<br>
+![Python](https://img.shields.io/badge/Python-4a5280?style=flat-square) ![Java](https://img.shields.io/badge/Java-4a5280?style=flat-square) ![C++](https://img.shields.io/badge/C%2B%2B-4a5280?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-4a5280?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4a5280?style=flat-square) ![MongoDB](https://img.shields.io/badge/MongoDB-4a5280?style=flat-square)
 
 ## Currently building: AutoDistill
 
 My MCA capstone: a self-improving platform that cuts LLM costs by finding which queries a small model can safely handle, training it, rolling it out gradually and watching for drift.
+
+<img src="./autodistill.svg" width="100%" alt="A query passes the safety gate and goes to the large model, because no adapter is approved yet"/>
 
 `Qwen2.5` `QLoRA` `PyTorch` `FastAPI` `Ollama` `scikit-learn`
 
@@ -67,7 +74,9 @@ Selected for **TCS Digital** through TCS NQT, awaiting joining letter. Open to c
 
 ## LeetCode
 
-183 problems solved in C++ and 55 in MySQL.
+183 problems solved in C++ and 55 in MySQL. The bigger the star, the more problems solved in that topic.
+
+<img src="./leetcode.svg" width="100%" alt="LeetCode problems solved by topic"/>
 
 <div align="center">
 
