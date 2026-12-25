@@ -2,11 +2,11 @@
 
 <img src="./header.svg" width="100%" alt="Krishna Prajapati, AI and ML Developer"/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ff5a1f?style=for-the-badge&logo=vercel&logoColor=white)](https://krishna-portfolio-zeta-neon.vercel.app)
-[![Resume](https://img.shields.io/badge/Resume-ff5a1f?style=for-the-badge)](https://github.com/Krishna-0510/Resume/blob/main/Krishna_Resume.pdf)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-14206b?style=for-the-badge)](https://www.linkedin.com/in/krishna-prajapati-781481343/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-14206b?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/5umI5BzB0l/)
-[![Email](https://img.shields.io/badge/Email-14206b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kp602552@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-9a5b36?style=for-the-badge&logo=vercel&logoColor=white)](https://krishna-portfolio-zeta-neon.vercel.app)
+[![Resume](https://img.shields.io/badge/Resume-9a5b36?style=for-the-badge)](https://github.com/Krishna-0510/Resume/blob/main/Krishna_Resume.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-5c4a3d?style=for-the-badge)](https://www.linkedin.com/in/krishna-prajapati-781481343/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-5c4a3d?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/5umI5BzB0l/)
+[![Email](https://img.shields.io/badge/Email-5c4a3d?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kp602552@gmail.com)
 
 
 Selected for **TCS Digital** through TCS NQT, awaiting joining letter. Open to conversations about AI/ML and full-stack work.
@@ -19,78 +19,28 @@ MCA student and AI/ML enthusiast building LLM-powered applications, RAG pipeline
 
 ## Skills
 
-**AI and LLM**<br>
-![RAG pipelines](https://img.shields.io/badge/RAG%20pipelines-ff5a1f?style=flat-square) ![Embeddings](https://img.shields.io/badge/Embeddings-ff5a1f?style=flat-square) ![pgvector](https://img.shields.io/badge/pgvector-ff5a1f?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-ff5a1f?style=flat-square) ![Machine learning](https://img.shields.io/badge/Machine%20learning-ff5a1f?style=flat-square) ![Feature engineering](https://img.shields.io/badge/Feature%20engineering-ff5a1f?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-ff5a1f?style=flat-square)
-
-**Backend**<br>
-![FastAPI](https://img.shields.io/badge/FastAPI-14206b?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-14206b?style=flat-square) ![Flask](https://img.shields.io/badge/Flask-14206b?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-14206b?style=flat-square) ![Express](https://img.shields.io/badge/Express-14206b?style=flat-square) ![.NET](https://img.shields.io/badge/.NET-14206b?style=flat-square) ![PHP](https://img.shields.io/badge/PHP-14206b?style=flat-square) ![REST APIs](https://img.shields.io/badge/REST%20APIs-14206b?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-14206b?style=flat-square)
-
-**Web and mobile**<br>
-![React.js](https://img.shields.io/badge/React.js-c2410c?style=flat-square) ![Next.js](https://img.shields.io/badge/Next.js-c2410c?style=flat-square) ![React Native](https://img.shields.io/badge/React%20Native-c2410c?style=flat-square) ![Kotlin Android](https://img.shields.io/badge/Kotlin%20Android-c2410c?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-c2410c?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-c2410c?style=flat-square) ![HTML](https://img.shields.io/badge/HTML-c2410c?style=flat-square) ![CSS](https://img.shields.io/badge/CSS-c2410c?style=flat-square) ![Bootstrap](https://img.shields.io/badge/Bootstrap-c2410c?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-c2410c?style=flat-square)
-
-**Languages and data**<br>
-![Python](https://img.shields.io/badge/Python-4a5280?style=flat-square) ![Java](https://img.shields.io/badge/Java-4a5280?style=flat-square) ![C++](https://img.shields.io/badge/C%2B%2B-4a5280?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-4a5280?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4a5280?style=flat-square) ![MongoDB](https://img.shields.io/badge/MongoDB-4a5280?style=flat-square) ![R](https://img.shields.io/badge/R-4a5280?style=flat-square) ![R Shiny](https://img.shields.io/badge/R%20Shiny-4a5280?style=flat-square)
+| Area | Tools |
+|---|---|
+| **AI and LLM** | RAG pipelines, embeddings, pgvector, Ollama, machine learning, feature engineering, scikit-learn |
+| **Backend** | FastAPI, Spring Boot, Flask, Node.js, Express, .NET, PHP, REST APIs, JWT |
+| **Web and mobile** | React.js, Next.js, React Native, Kotlin Android, JavaScript, TypeScript, HTML, CSS, Bootstrap, Streamlit |
+| **Languages and data** | Python, Java, C++, MySQL, PostgreSQL, MongoDB |
 
 ## My repositories
 
+Select a card to open its repository.
+
 <div align="center">
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3 align="center"><a href="https://github.com/Krishna-0510/yatraverse">YatraVerse AI</a></h3>
-<p align="center">
-<a href="https://github.com/Krishna-0510/yatraverse"><img src="https://img.shields.io/badge/View%20repository-14206b?style=for-the-badge&logo=github&logoColor=white" alt="YatraVerse AI repository"/></a>
-</p>
-<p>RAG tourism assistant for Indian heritage: Android app, Spring Boot backend and a FastAPI service that answers with a self-hosted Qwen3 4B model.</p>
-<p align="center"><code>Kotlin</code> <code>Spring Boot</code> <code>FastAPI</code> <code>pgvector</code></p>
-</td>
-<td width="50%" valign="top">
-<h3 align="center"><a href="https://github.com/Krishna-0510/mindwatch">MindWatch</a></h3>
-<p align="center">
-<a href="https://github.com/Krishna-0510/mindwatch"><img src="https://img.shields.io/badge/View%20repository-14206b?style=for-the-badge&logo=github&logoColor=white" alt="MindWatch repository"/></a>
-</p>
-<p>Wellness dashboard that turns daily mood and sleep check-ins into AI-generated insights.</p>
-<p align="center"><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3 align="center"><a href="https://github.com/Krishna-0510/kirana">Krishna Kirana Stores</a></h3>
-<p align="center">
-<a href="https://github.com/Krishna-0510/kirana"><img src="https://img.shields.io/badge/View%20repository-14206b?style=for-the-badge&logo=github&logoColor=white" alt="Krishna Kirana Stores repository"/></a>
-</p>
-<p>E-commerce platform for a local kirana store that handles live customer orders, with a React Native admin app.</p>
-<p align="center"><code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code></p>
-</td>
-<td width="50%" valign="top">
-<h3 align="center"><a href="https://github.com/Krishna-0510/contextly">Contextly</a></h3>
-<p align="center">
-<a href="https://github.com/Krishna-0510/contextly"><img src="https://img.shields.io/badge/View%20repository-14206b?style=for-the-badge&logo=github&logoColor=white" alt="Contextly repository"/></a>
-</p>
-<p>AI session manager that resumes interrupted coding sessions with their context intact. In development.</p>
-<p align="center"><code>JavaScript</code> <code>Chrome extension</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3 align="center"><a href="https://github.com/Krishna-0510/events">Event Management System</a></h3>
-<p align="center">
-<a href="https://github.com/Krishna-0510/events"><img src="https://img.shields.io/badge/View%20repository-14206b?style=for-the-badge&logo=github&logoColor=white" alt="Event Management System repository"/></a>
-</p>
-<p>Event management with scheduling and Chart.js reports.</p>
-<p align="center"><code>ASP.NET</code> <code>SQL Server</code> <code>Chart.js</code></p>
-</td>
-<td width="50%" valign="top">
-<h3 align="center"><a href="https://github.com/Krishna-0510/smartfleet">SmartFleet Analytics</a></h3>
-<p align="center">
-<a href="https://github.com/Krishna-0510/smartfleet"><img src="https://img.shields.io/badge/View%20repository-14206b?style=for-the-badge&logo=github&logoColor=white" alt="SmartFleet Analytics repository"/></a>
-<a href="https://smartfleet-analytics.shinyapps.io/smartfleetanalytics/"><img src="https://img.shields.io/badge/Live%20demo-ff5a1f?style=for-the-badge" alt="SmartFleet Analytics live demo"/></a>
-</p>
-<p>Fleet dashboard tracking KPIs across 5,000+ delivery records.</p>
-<p align="center"><code>R</code> <code>R Shiny</code></p>
-</td>
-</tr>
-</table>
+
+<a href="https://github.com/Krishna-0510/yatraverse"><img src="./card-yatraverse.svg" width="49%" alt="YatraVerse AI: RAG travel assistant for Indian heritage, with an Android app, Spring Boot and FastAPI. Built with Kotlin, Spring Boot, pgvector."/></a>
+<a href="https://github.com/Krishna-0510/mindwatch"><img src="./card-mindwatch.svg" width="49%" alt="MindWatch: Turns daily mood and sleep check-ins into AI-generated insights. Built with Python, FastAPI, PostgreSQL."/></a>
+<a href="https://github.com/Krishna-0510/kirana"><img src="./card-kirana.svg" width="49%" alt="Krishna Kirana Stores: Online store for a local grocery shop, handling live customer orders. Built with React, Node.js, MongoDB."/></a>
+<a href="https://github.com/Krishna-0510/contextly"><img src="./card-contextly.svg" width="49%" alt="Contextly: Resumes interrupted AI coding sessions with context intact. In development. Built with JavaScript, Chrome extension."/></a>
+<a href="https://github.com/Krishna-0510/events"><img src="./card-events.svg" width="49%" alt="Event Management: Schedules events and reports on them with charts. Built with ASP.NET, SQL Server, Chart.js."/></a>
+<a href="https://github.com/Krishna-0510/smartfleet"><img src="./card-smartfleet.svg" width="49%" alt="SmartFleet Analytics: Fleet dashboard tracking KPIs across 5,000+ delivery records. Built with R, R Shiny."/></a>
+
+<a href="https://smartfleet-analytics.shinyapps.io/smartfleetanalytics/">SmartFleet live demo</a>
+
 </div>
 
 ## Education
