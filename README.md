@@ -3,9 +3,13 @@
 <img src="./header.svg" width="100%" alt="Krishna Prajapati, AI and ML Developer"/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ff5a1f?style=for-the-badge&logo=vercel&logoColor=white)](https://krishna-portfolio-zeta-neon.vercel.app)
+[![Resume](https://img.shields.io/badge/Resume-ff5a1f?style=for-the-badge)](https://github.com/Krishna-0510/Resume/blob/main/Krishna_Resume.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-14206b?style=for-the-badge)](https://www.linkedin.com/in/krishna-prajapati-781481343/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-14206b?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/5umI5BzB0l/)
 [![Email](https://img.shields.io/badge/Email-14206b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kp602552@gmail.com)
+
+
+Selected for **TCS Digital** through TCS NQT, awaiting joining letter. Open to conversations about AI/ML and full-stack work.
 
 </div>
 
@@ -25,17 +29,7 @@ MCA student and AI/ML enthusiast building LLM-powered applications, RAG pipeline
 ![React.js](https://img.shields.io/badge/React.js-c2410c?style=flat-square) ![Next.js](https://img.shields.io/badge/Next.js-c2410c?style=flat-square) ![React Native](https://img.shields.io/badge/React%20Native-c2410c?style=flat-square) ![Kotlin Android](https://img.shields.io/badge/Kotlin%20Android-c2410c?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-c2410c?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-c2410c?style=flat-square) ![HTML](https://img.shields.io/badge/HTML-c2410c?style=flat-square) ![CSS](https://img.shields.io/badge/CSS-c2410c?style=flat-square) ![Bootstrap](https://img.shields.io/badge/Bootstrap-c2410c?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-c2410c?style=flat-square)
 
 **Languages and data**<br>
-![Python](https://img.shields.io/badge/Python-4a5280?style=flat-square) ![Java](https://img.shields.io/badge/Java-4a5280?style=flat-square) ![C++](https://img.shields.io/badge/C%2B%2B-4a5280?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-4a5280?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4a5280?style=flat-square) ![MongoDB](https://img.shields.io/badge/MongoDB-4a5280?style=flat-square)
-
-## Currently building: AutoDistill
-
-My MCA capstone: a self-improving platform that cuts LLM costs by finding which queries a small model can safely handle, training it, rolling it out gradually and watching for drift.
-
-<img src="./autodistill.svg" width="100%" alt="A query passes the safety gate and goes to the large model, because no adapter is approved yet"/>
-
-`Qwen2.5` `QLoRA` `PyTorch` `FastAPI` `Ollama` `scikit-learn`
-
-**Progress so far:** the safety gate rejected both tested adapters because the AI judge failed calibration against human labels. Rollback and drift handling are demonstrated in simulation, with a 61.9% cost saving on synthetic traffic at assumed prices.
+![Python](https://img.shields.io/badge/Python-4a5280?style=flat-square) ![Java](https://img.shields.io/badge/Java-4a5280?style=flat-square) ![C++](https://img.shields.io/badge/C%2B%2B-4a5280?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-4a5280?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4a5280?style=flat-square) ![MongoDB](https://img.shields.io/badge/MongoDB-4a5280?style=flat-square) ![R](https://img.shields.io/badge/R-4a5280?style=flat-square) ![R Shiny](https://img.shields.io/badge/R%20Shiny-4a5280?style=flat-square)
 
 ## My repositories
 
@@ -141,19 +135,13 @@ My MCA capstone: a self-improving platform that cuts LLM costs by finding which 
 - **Master of Computer Application**, Vellore Institute of Technology, 2025–2027, CGPA 8.02
 - **Bachelor of Computer Application**, SEMCOM, Charotar Vidyamandal University, 2022–2025, CGPA 9.26
 
-Selected for **TCS Digital** through TCS NQT, awaiting joining letter. Open to conversations about AI/ML and full-stack work.
-
 ## LeetCode
 
 183 problems solved in C++ and 55 in MySQL. The bigger the star, the more problems solved in that topic.
 
 <img src="./leetcode.svg" width="100%" alt="LeetCode problems solved by topic"/>
 
-<div align="center">
-
-[![LeetCode stats](https://leetcard.jacoblin.cool/5umI5BzB0l?theme=light&ext=heatmap)](https://leetcode.com/u/5umI5BzB0l/)
-
-</div>
+**Achievements:** 50 Days Badge 2026, 100 Days Badge 2026 and Top SQL 50.
 
 ## GitHub activity
 
